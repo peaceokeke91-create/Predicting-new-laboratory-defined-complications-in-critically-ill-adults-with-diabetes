@@ -4,7 +4,7 @@
 # at-risk patients exactly as Cell 13 did. The scores are then checked against the AUROC values that Cell 13 already saved: if one differs, this cell stops.
 #
 # The files written here hold ONE ROW PER PATIENT. They stay in the Colab runtime (/content/private_exports) and are NOT part of the aggregate folder that
-# Cells 20 and 21 save. Do not copy them to Drive, do not zip them, and do not send them to anyone. Delete the folder when the analysis is finished.
+# Cells 20 and 21 save. 
 for _need in ("AN", "RES", "STAYS", "SERIES", "TBL", "IS_DEV", "ACTIVE_DBS", "LABELS", "COMP_NAMES", "STATUS", "lr_matrix", "md5_file",
               "MODEL_DIR", "LANDMARK_H", "WINDOW_BEFORE_H", "OUTPUT_DIR", "FEATURES", "ANALYTES"):
     if _need not in globals():
