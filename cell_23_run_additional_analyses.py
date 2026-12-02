@@ -2,7 +2,7 @@
 # Run Cell 22 first. Cell 22 must end with the line "Written to /content/private_exports".
 # Needs three names from the main notebook: OUTPUT_DIR, N_BOOT (1000 in the manuscript) and RANDOM_SEED (2026 in the manuscript).
 # REPO_DIR is the folder that holds this repository. In Colab:  !git clone <repository URL> /content/icu-diabetes-lab-complications
-# A full run takes roughly 10 to 25 minutes with 1,000 resamples. Leave the tab open.
+# A full run takes roughly 10 to 25 minutes with 1,000 resamples.
 import os, sys, subprocess, shutil
 print("Cell 23 started", flush=True)
 
@@ -39,4 +39,4 @@ try:
     files.download(_zip)
 except Exception as _e:
     print("Automatic download did not start (" + str(_e) + "). In Colab, open the Files panel, find the zip and download it.")
-print("Share only this zip of aggregate tables. Never share the private_exports folder; delete it when you have finished: shutil.rmtree(EXPORT_DIR)")
+
