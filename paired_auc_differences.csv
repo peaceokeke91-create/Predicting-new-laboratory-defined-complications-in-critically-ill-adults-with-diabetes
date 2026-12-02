@@ -1,0 +1,101 @@
+outcome,database,resampling,comparison,diff,ci_lo,ci_hi,interval_excludes_zero
+hypoglycaemia,MIMIC-IV test,patients,xgboost minus base_last,0.15750615985085525,0.11036766497177733,0.20510931385475129,True
+hypoglycaemia,MIMIC-IV test,patients,xgboost minus base_5sum,0.07837933233758165,0.046045767729258356,0.11282096713456823,True
+hypoglycaemia,MIMIC-IV test,patients,logistic minus base_last,0.14248947919278698,0.0974158306667129,0.18991226411535342,True
+hypoglycaemia,MIMIC-IV test,patients,logistic minus base_5sum,0.06336265167951338,0.035081816110493824,0.09221448599352856,True
+hypoglycaemia,MIMIC-IV test,patients,xgboost minus logistic,0.015016680658068271,-0.008395702360168497,0.03859462532422027,False
+hypoglycaemia,NWICU,patients,xgboost minus base_last,0.08447089001633268,0.02213555569410017,0.14562350218563871,True
+hypoglycaemia,NWICU,patients,xgboost minus base_5sum,0.03756191570446121,0.003525131989185965,0.0730995646419735,True
+hypoglycaemia,NWICU,patients,logistic minus base_last,0.06458438404937894,0.004915351967558738,0.12194311160944042,True
+hypoglycaemia,NWICU,patients,logistic minus base_5sum,0.017675409737507475,-0.009641563324984306,0.04805290892200261,False
+hypoglycaemia,NWICU,patients,xgboost minus logistic,0.019886505966953738,-0.009613353004809727,0.05231334684750732,False
+hypoglycaemia,eICU-CRD,patients,xgboost minus base_last,0.11791708940995527,0.10264299192298504,0.13433762492170204,True
+hypoglycaemia,eICU-CRD,patients,xgboost minus base_5sum,0.024538014571861222,0.014911475218742167,0.034955560043158126,True
+hypoglycaemia,eICU-CRD,patients,logistic minus base_last,0.10108392921445142,0.08547972225222515,0.11822036052987668,True
+hypoglycaemia,eICU-CRD,patients,logistic minus base_5sum,0.007704854376357373,-0.0010068073371325037,0.016520648987227774,False
+hypoglycaemia,eICU-CRD,patients,xgboost minus logistic,0.01683316019550385,0.00920615671306278,0.02498678388950333,True
+hypoglycaemia,eICU-CRD,hospitals,xgboost minus base_last,0.11791708940995527,0.09852206738051278,0.13748939320009354,True
+hypoglycaemia,eICU-CRD,hospitals,xgboost minus base_5sum,0.024538014571861222,0.012434403755864307,0.03692489400689923,True
+hypoglycaemia,eICU-CRD,hospitals,logistic minus base_last,0.10108392921445142,0.08385948060770602,0.11948024379422972,True
+hypoglycaemia,eICU-CRD,hospitals,logistic minus base_5sum,0.007704854376357373,-0.002373944422527191,0.017425167106471174,False
+hypoglycaemia,eICU-CRD,hospitals,xgboost minus logistic,0.01683316019550385,0.008062787551283371,0.02572280979456973,True
+hypokalaemia,MIMIC-IV test,patients,xgboost minus base_last,0.06505574732716735,0.040025034776695535,0.0892764547173591,True
+hypokalaemia,MIMIC-IV test,patients,xgboost minus base_5sum,0.056838799958268904,0.03441090893918829,0.07969804034679231,True
+hypokalaemia,MIMIC-IV test,patients,logistic minus base_last,0.05003367973183215,0.024821007125746475,0.07482137985841028,True
+hypokalaemia,MIMIC-IV test,patients,logistic minus base_5sum,0.041816732362933706,0.020487871057123023,0.06493103592958328,True
+hypokalaemia,MIMIC-IV test,patients,xgboost minus logistic,0.015022067595335198,-0.005235257427071338,0.035305337420047496,False
+hypokalaemia,NWICU,patients,xgboost minus base_last,0.031433346756210234,0.003687441929789335,0.05848665814656697,True
+hypokalaemia,NWICU,patients,xgboost minus base_5sum,0.02986590112968668,0.004062845179539823,0.05589692152787281,True
+hypokalaemia,NWICU,patients,logistic minus base_last,0.014760834643146259,-0.015475751581248727,0.04304292279988113,False
+hypokalaemia,NWICU,patients,logistic minus base_5sum,0.013193389016622703,-0.01205772130597478,0.03897788241822104,False
+hypokalaemia,NWICU,patients,xgboost minus logistic,0.016672512113063975,-0.00584234376445675,0.0378133939260197,False
+hypokalaemia,eICU-CRD,patients,xgboost minus base_last,0.02894597834476742,0.020930739696467714,0.03679765118866077,True
+hypokalaemia,eICU-CRD,patients,xgboost minus base_5sum,0.02261738541743019,0.01483328528736531,0.03037945109429135,True
+hypokalaemia,eICU-CRD,patients,logistic minus base_last,0.009260120076869827,0.001431504020449215,0.01711051561871389,True
+hypokalaemia,eICU-CRD,patients,logistic minus base_5sum,0.002931527149532598,-0.004650525721261478,0.00994010509614646,False
+hypokalaemia,eICU-CRD,patients,xgboost minus logistic,0.019685858267897594,0.012847910534895129,0.02636636495892715,True
+hypokalaemia,eICU-CRD,hospitals,xgboost minus base_last,0.02894597834476742,0.020141048847159997,0.037205176083610465,True
+hypokalaemia,eICU-CRD,hospitals,xgboost minus base_5sum,0.02261738541743019,0.012898652563529464,0.03160419571148332,True
+hypokalaemia,eICU-CRD,hospitals,logistic minus base_last,0.009260120076869827,0.00011872306191727249,0.017948644578809965,True
+hypokalaemia,eICU-CRD,hospitals,logistic minus base_5sum,0.002931527149532598,-0.007012668956300977,0.012307879281784244,False
+hypokalaemia,eICU-CRD,hospitals,xgboost minus logistic,0.019685858267897594,0.01100765424513465,0.02769414894720721,True
+thrombocytopenia,MIMIC-IV test,patients,xgboost minus base_last,0.010233319688907061,-0.004268393964724046,0.025725050100171693,False
+thrombocytopenia,MIMIC-IV test,patients,xgboost minus base_5sum,0.007680313459004107,-0.006850279964126879,0.02234169098738889,False
+thrombocytopenia,MIMIC-IV test,patients,logistic minus base_last,0.01236279661839057,-0.00020110913310720756,0.025471175558982484,False
+thrombocytopenia,MIMIC-IV test,patients,logistic minus base_5sum,0.009809790388487616,-0.002076603838699617,0.02180543294437917,False
+thrombocytopenia,MIMIC-IV test,patients,xgboost minus logistic,-0.002129476929483509,-0.01328228394421301,0.009643321617448014,False
+thrombocytopenia,NWICU,patients,xgboost minus base_last,0.015028239743267613,-0.010906303300034271,0.041531509138998314,False
+thrombocytopenia,NWICU,patients,xgboost minus base_5sum,0.01756590303324923,-0.0069357979304190374,0.04466840572917835,False
+thrombocytopenia,NWICU,patients,logistic minus base_last,0.009536835253745712,-0.008558844633614301,0.02887045769938594,False
+thrombocytopenia,NWICU,patients,logistic minus base_5sum,0.01207449854372733,-0.005305722944257676,0.030496961701817062,False
+thrombocytopenia,NWICU,patients,xgboost minus logistic,0.0054914044895219005,-0.012126221875451967,0.022461583874340788,False
+thrombocytopenia,eICU-CRD,patients,xgboost minus base_last,0.022167155857755527,0.015262944455958664,0.028928084031761288,True
+thrombocytopenia,eICU-CRD,patients,xgboost minus base_5sum,0.015908868094519857,0.009514842240872377,0.02249967327728619,True
+thrombocytopenia,eICU-CRD,patients,logistic minus base_last,0.017263952364554247,0.010435760574238801,0.02359353814901873,True
+thrombocytopenia,eICU-CRD,patients,logistic minus base_5sum,0.011005664601318577,0.004705157493910764,0.01702557358736433,True
+thrombocytopenia,eICU-CRD,patients,xgboost minus logistic,0.00490320349320128,-0.0010802898612118832,0.011165180661263256,False
+thrombocytopenia,eICU-CRD,hospitals,xgboost minus base_last,0.022167155857755527,0.015063439546558931,0.028793245830368932,True
+thrombocytopenia,eICU-CRD,hospitals,xgboost minus base_5sum,0.015908868094519857,0.009259882337554018,0.022041235643432997,True
+thrombocytopenia,eICU-CRD,hospitals,logistic minus base_last,0.017263952364554247,0.010304907101821994,0.023768361181622136,True
+thrombocytopenia,eICU-CRD,hospitals,logistic minus base_5sum,0.011005664601318577,0.00465874036307867,0.016709108142047322,True
+thrombocytopenia,eICU-CRD,hospitals,xgboost minus logistic,0.00490320349320128,-0.001697932594141399,0.011213246608119067,False
+anaemia,MIMIC-IV test,patients,xgboost minus base_last,0.030899709540173514,0.012947923376765919,0.048099610350462244,True
+anaemia,MIMIC-IV test,patients,xgboost minus base_5sum,0.024296180385097954,0.007928894553722726,0.04050583190278791,True
+anaemia,MIMIC-IV test,patients,logistic minus base_last,0.039003265968472145,0.022442422393228127,0.05572215933665771,True
+anaemia,MIMIC-IV test,patients,logistic minus base_5sum,0.032399736813396585,0.017633063423949966,0.047241203118718635,True
+anaemia,MIMIC-IV test,patients,xgboost minus logistic,-0.00810355642829863,-0.021532843849091324,0.005582092153041154,False
+anaemia,NWICU,patients,xgboost minus base_last,0.002503294618994234,-0.018655428267023263,0.026442073937580107,False
+anaemia,NWICU,patients,xgboost minus base_5sum,0.003884263421723544,-0.018964222285047554,0.028124107378179882,False
+anaemia,NWICU,patients,logistic minus base_last,-0.00468636458808025,-0.0186335305067202,0.008842573512988953,False
+anaemia,NWICU,patients,logistic minus base_5sum,-0.0033053957853509397,-0.01673007345098029,0.010406125504825819,False
+anaemia,NWICU,patients,xgboost minus logistic,0.007189659207074484,-0.010028348317708182,0.02662300327698829,False
+anaemia,eICU-CRD,patients,xgboost minus base_last,0.0041947593375759595,-0.002266130344636813,0.011190316059898288,False
+anaemia,eICU-CRD,patients,xgboost minus base_5sum,0.001830890821716502,-0.00421766211495383,0.008583367733768233,False
+anaemia,eICU-CRD,patients,logistic minus base_last,0.0012509094675934307,-0.004724723180878137,0.0072523210796297775,False
+anaemia,eICU-CRD,patients,logistic minus base_5sum,-0.0011129590482660268,-0.006530001566904598,0.004393428755202611,False
+anaemia,eICU-CRD,patients,xgboost minus logistic,0.002943849869982529,-0.0025311425554762957,0.008912473513080587,False
+anaemia,eICU-CRD,hospitals,xgboost minus base_last,0.0041947593375759595,-0.002449795185898876,0.010935054125947747,False
+anaemia,eICU-CRD,hospitals,xgboost minus base_5sum,0.001830890821716502,-0.004601600505860964,0.008323713625174036,False
+anaemia,eICU-CRD,hospitals,logistic minus base_last,0.0012509094675934307,-0.004962447690839117,0.0074086098652136655,False
+anaemia,eICU-CRD,hospitals,logistic minus base_5sum,-0.0011129590482660268,-0.007155141161791623,0.00468352619005401,False
+anaemia,eICU-CRD,hospitals,xgboost minus logistic,0.002943849869982529,-0.003458900201802739,0.009038061854807948,False
+acute_kidney_injury,MIMIC-IV test,patients,xgboost minus base_last,0.05909864986131508,0.031771462285426724,0.08700113069692335,True
+acute_kidney_injury,MIMIC-IV test,patients,xgboost minus base_5sum,-0.009545806820035918,-0.03554185302707151,0.015460696792041121,False
+acute_kidney_injury,MIMIC-IV test,patients,logistic minus base_last,0.07737243024963292,0.051842804803852595,0.10494773837696764,True
+acute_kidney_injury,MIMIC-IV test,patients,logistic minus base_5sum,0.008727973568281922,-0.005476896928230443,0.024185523208997962,False
+acute_kidney_injury,MIMIC-IV test,patients,xgboost minus logistic,-0.01827378038831784,-0.03767038721487716,0.0015685010034879484,False
+acute_kidney_injury,NWICU,patients,xgboost minus base_last,0.030153432767661248,0.0016232639412901407,0.06007876684507623,True
+acute_kidney_injury,NWICU,patients,xgboost minus base_5sum,0.008991698402472492,-0.02362718660107655,0.039542057406814934,False
+acute_kidney_injury,NWICU,patients,logistic minus base_last,0.03577209749891952,0.008032486700564584,0.06315644920584179,True
+acute_kidney_injury,NWICU,patients,logistic minus base_5sum,0.014610363133730764,-0.0046882495261400476,0.032294353550678695,False
+acute_kidney_injury,NWICU,patients,xgboost minus logistic,-0.005618664731258272,-0.03199088665565941,0.021683852570411662,False
+acute_kidney_injury,eICU-CRD,patients,xgboost minus base_last,0.026150632163291276,0.01800908897952436,0.03453530445169751,True
+acute_kidney_injury,eICU-CRD,patients,xgboost minus base_5sum,-0.009148607026123634,-0.01756212057532778,-0.00021199361705028798,True
+acute_kidney_injury,eICU-CRD,patients,logistic minus base_last,0.04001359455246034,0.03296641924359497,0.04807956074167828,True
+acute_kidney_injury,eICU-CRD,patients,logistic minus base_5sum,0.0047143553630454305,0.00030758797016204327,0.009251481815352925,True
+acute_kidney_injury,eICU-CRD,patients,xgboost minus logistic,-0.013862962389169065,-0.021415791125872385,-0.006218981057961317,True
+acute_kidney_injury,eICU-CRD,hospitals,xgboost minus base_last,0.026150632163291276,0.015869311104940498,0.03667244286669395,True
+acute_kidney_injury,eICU-CRD,hospitals,xgboost minus base_5sum,-0.009148607026123634,-0.01862783736794819,0.0011999057805172568,False
+acute_kidney_injury,eICU-CRD,hospitals,logistic minus base_last,0.04001359455246034,0.030434885037086877,0.051044139174379714,True
+acute_kidney_injury,eICU-CRD,hospitals,logistic minus base_5sum,0.0047143553630454305,-0.0009295991266289132,0.010837626354910654,False
+acute_kidney_injury,eICU-CRD,hospitals,xgboost minus logistic,-0.013862962389169065,-0.02150321446434742,-0.0059895936470237875,True

@@ -1,0 +1,89 @@
+Reproducibility record, created 2026-10-20 05:51:35
+
+Databases: MIMIC-IV 3.1 (development and internal test); NWICU 0.1.0 (external validation); eICU-CRD 2.0 (external validation)
+Cohort sizes: MIMIC-IV 15,352; NWICU 2,218; eICU-CRD 28,777
+
+Software: python 3.13.16, numpy 2.1.3, pandas 2.2.3, scipy 1.16.3, scikit-learn 1.6.1, xgboost 3.4.1, statsmodels 0.15.0, duckdb 1.3.2, matplotlib 3.10.0, openpyxl 3.1.5
+
+Settings: random_seed = 2026; landmark_hours = 24; hours_before_icu_admission_in_predictor_window = 6; development_fraction = 0.8; cv_folds = 5; xgboost_random_search_iterations = 30; bootstrap_resamples = 1000; small_cell_suppression_below = 11; min_events_external_validation = 100; sensitivity_horizon_hours = 72; tied_times_rule = first and last laboratory value = mean of the values at the first and at the last time; rows ordered by patient, analyte, time and value (Cell 11, check 11D); aki_rule = creatinine rise of at least 0.3 mg/dL or ratio of at least 1.5 against the lowest creatinine of the baseline window. A patient who had already met this inside the baseline window (a creatinine at least that far above the lowest earlier creatinine of the window) is counted as before hour 24 and is not at risk
+
+Notes:
+  All models and saved external results made before 2026-10-20 05:26:59 were set aside, after two corrections: (1) the first and last laboratory value no longer depend on the order of the extracted rows when two values share a time; (2) AKI already present at hour 24 is counted as 'before hour 24' and is not at risk, as for the other complications. All 18 models were developed again in MIMIC-IV from the corrected data, frozen (fingerprints below) and applied once to NWICU and eICU-CRD. The earlier files are kept in superseded_before_final_run and are not used.
+
+Complications:
+  hypoglycaemia: glucose below 70 mg/dL
+  severe_hypoglycaemia: glucose below 54 mg/dL
+  hypokalaemia: potassium below 3.5 mmol/L
+  hyperkalaemia: potassium above 5.5 mmol/L
+  hyponatraemia: sodium below 130 mmol/L
+  hypernatraemia: sodium above 150 mmol/L
+  thrombocytopenia: platelets below 100 x 10^9/L
+  anaemia: haemoglobin below 8 g/dL
+  acute_kidney_injury: creatinine at least 0.3 mg/dL above, or 1.5 times, the lowest creatinine of the baseline window (a patient who already met this inside the baseline window counts as 'before hour 24')
+
+Frozen model fingerprints (md5):
+  acute_kidney_injury__h72.pkl: 43e08d19e74841da3c1feb5946ee9fa2
+  acute_kidney_injury__primary.pkl: eec24665aafee6cd61e49d906d066c61
+  anaemia__h72.pkl: ee1b192e8250a7b3c02807d54a58e95d
+  anaemia__primary.pkl: 6288e48c28be056c5c3872de52aa4361
+  hyperkalaemia__h72.pkl: 12a5e103ec906ae51297d6bc24b12cb3
+  hyperkalaemia__primary.pkl: 56f10b3e5113bb894ca1d179b7e9caf7
+  hypernatraemia__h72.pkl: 6b5b250fa90e41de13469cb816a6d747
+  hypernatraemia__primary.pkl: 261b27ba59c45371adc849224441992e
+  hypoglycaemia__h72.pkl: d54bbdf47ff3fdbf7e3c970b3a0698d7
+  hypoglycaemia__primary.pkl: f80bd65723de5e12b3af45ee07247421
+  hypokalaemia__h72.pkl: 765116cb61e8f763ecdf94c90446ca52
+  hypokalaemia__primary.pkl: cdc1cde638280ed15bf93aa15d54ecd8
+  hyponatraemia__h72.pkl: b3db2d722c64c7ea7d08ab9c1850a9b4
+  hyponatraemia__primary.pkl: 923c1895be4a84af25398291b753a979
+  severe_hypoglycaemia__h72.pkl: e609cb4fa0a57c4f3e2911f0fdaecc85
+  severe_hypoglycaemia__primary.pkl: 71936dcd1ff387f93f7a9a6dfada746d
+  thrombocytopenia__h72.pkl: f6c4d22e10f1bb40a93a368ff9a69fc8
+  thrombocytopenia__primary.pkl: 40e81195efe7213c3e2fbf74618e6f02
+
+Result files (md5):
+  tables/baseline_documentation_depth.csv: aa701e4badcfc3fd235001f3a4cafbc2
+  tables/baseline_prevalence_three_databases.csv: 9eb83fa9813c026f5e745b556ac43816
+  tables/cohort_flow_three_databases.csv: 388085aff089b77bb51af97c6483d0c1
+  tables/complication_burden.csv: 2ed814194102fa05381f33dee4be3bea
+  tables/complication_burden.xlsx: 6fdeb0a156b2110875706b9f89ce0d07
+  tables/complication_cooccurrence.csv: c61049d3782e50ff0e56dcba1070a1a6
+  tables/eicu_mapping_by_source.csv: 52ce942a48dc19bbef6e1aa006efa876
+  tables/eicu_mapping_matched.csv: 9f16e0206dfc47d5e47fcb806672a545
+  tables/eicu_mapping_unmatched.csv: 6e1ca75fedf3cb411000ba03d7da468e
+  tables/external_validation_all.csv: c8f8a4f70039477c68f6e83ff23e4a89
+  tables/icu_complications_drug_pairs.csv: cef4ad96d66bdadb34c5ae44cc35e957
+  tables/icu_complications_main.csv: 12713ebadcb7e9df7a5347bf1c466d1b
+  tables/icu_complications_readout.csv: 92c2cbd7b616864459b7dc5e1d62483f
+  tables/icu_drug_class_counts.csv: ef3cd7e5f6485dbf4f90a1d2148dd541
+  tables/icu_drug_names_matched.csv: edff1c78e58fde57a4e8d518ee80afac
+  tables/icu_measurement_counts.csv: 2929cf24af445dfdeb9ab59d97fbe3f9
+  tables/icu_measurement_items_matched.csv: 4342ba3a75a3a8675f8285ba69e7cce5
+  tables/icu_time_at_risk.csv: ab23d8acfe78313349e6fd09f3081b2f
+  tables/internal_validation_all.csv: 42eb37e6e3c4dd82fc33b0dfed8769f8
+  tables/manuscript_tables.xlsx: 992ef359dd2730ef14c48aee9b891bd3
+  tables/model_hyperparameters.csv: 9173048d64c8e647482d492b9524fb80
+  tables/participant_flow.csv: 42d19c55f7c62704aede694d1e062b61
+  tables/performance_all_models.csv: 2fa884de9dab5155df5cf5b16f06aecd
+  tables/predictor_effects.xlsx: 5536f8daeaa2fe23eedd5d4f8b89163b
+  tables/predictor_effects_all.csv: 6ca4bc6ed47c06d9b13f48e44fc22d4f
+  tables/recalibration_secondary.csv: c42b0408aa0b75748d8510f5ef1b2888
+  tables/subgroup_analysis.xlsx: 55e68c91d285f24a4598b724d8a480dc
+  tables/subgroup_importance.csv: b2ebc9b186219b3c9579678788221e28
+  tables/subgroup_performance.csv: 147edc38555e2271f709d11cf95bf596
+  figures/calibration_xgboost_primary.png: 20f9637d47d9e435ffad36bbfcc0d618
+  figures/complication_burden.png: c39fb390ceb46f63a87e968b0c68d2fb
+  figures/complication_cooccurrence.png: 568b780c852ac9bf56e501eb1a60bbce
+  figures/decision_curves_xgboost_primary.png: 992bee50cea25647339a479ce44e91ca
+  figures/figure1_participant_flow.pdf: 7e527e22598f0c9492958843569dee5d
+  figures/figure1_participant_flow.png: 2344bddb6cada093706687a9f62a2003
+  figures/figure2_study_design.pdf: 4a4b0037e084f8c4f6527b7b2d340de8
+  figures/figure2_study_design.png: 97ad8a04e6dc85c35d5c3fe5a56ad137
+  figures/pr_xgboost_primary.png: fabda82ff383aa14e5c81ec1db376b49
+  figures/predictor_importance_heatmap.png: 073bce725a34398289ee49af3125077e
+  figures/roc_xgboost_primary.png: 3889aef2859271aaf68ae0d21cfde1e3
+  figures/shap_beeswarm_mimic.png: 4d575f2c2cb10551a0b05834a37a7fa2
+  figures/shap_dependence.png: 741be95e97aa59594c742767cb2daa44
+  figures/shap_importance_mimic.png: 7b6e3bbcbdcc0181d3c9ec0269215f0d
+  figures/shap_profiles.png: 94edbf7b37d9d8e0bdc6ef8bbe008ea0
+  figures/subgroup_auroc_forest.png: 3559b6f8ca1713bf196cebe88963dd2d
