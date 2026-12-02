@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+type: software
+title: "Code for: Predicting new laboratory-defined complications in critically ill adults with diabetes: explainable machine learning with external validation"
+version: 1.0.0
+authors:
+  - family-names: Okeke
+    given-names: Peace Chinenye
+  - family-names: Nworu
+    given-names: Charles
+  - family-names: Ugwu
+    given-names: Ifeoma Precious
+  - family-names: Musa
+    given-names: Iliyasu
+license: MIT
+abstract: "Code, settings and aggregate output for a prediction study in adults with diabetes in intensive care. Models developed in MIMIC-IV were frozen and applied once to NWICU and eICU-CRD. The data are not included."
+keywords:
+  - intensive care
+  - diabetes
+  - prediction model
+  - external validation
+  - MIMIC-IV
+  - eICU-CRD
+  - NWICU

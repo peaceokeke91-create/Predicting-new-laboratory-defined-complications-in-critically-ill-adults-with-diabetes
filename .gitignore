@@ -1,0 +1,21 @@
+# Patient-level or credentialed material: never commit
+private_exports/
+physionet/
+physionet_outputs/
+superseded_before_final_run/
+superseded_first_run/
+synth_demo/
+synth_out/
+mimic.csv
+nwicu.csv
+eicu.csv
+cutoffs.json
+*.pkl
+*.parquet
+*.duckdb
+*.db
+*.zip
+.env
+# General
+__pycache__/
+.ipynb_checkpoints/
