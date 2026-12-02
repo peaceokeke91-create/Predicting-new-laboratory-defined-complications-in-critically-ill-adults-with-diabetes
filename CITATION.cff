@@ -7,10 +7,10 @@ authors:
   - family-names: Okeke
     given-names: Peace Chinenye
   - family-names: Nworu
-    given-names: Charles
+    given-names: Charles Chinedu
   - family-names: Ugwu
     given-names: Ifeoma Precious
-  - family-names: Musa
+  - family-names: Abdulsalam Musa
     given-names: Iliyasu
 license: MIT
 abstract: "Code, settings and aggregate output for a prediction study in adults with diabetes in intensive care. Models developed in MIMIC-IV were frozen and applied once to NWICU and eICU-CRD. The data are not included."
