@@ -42,7 +42,7 @@
     "aki_rule": "creatinine rise of at least 0.3 mg/dL or ratio of at least 1.5 against the lowest creatinine of the baseline window. A patient who had already met this inside the baseline window (a creatinine at least that far above the lowest earlier creatinine of the window) is counted as before hour 24 and is not at risk"
   },
   "notes": [
-    "All models and saved external results made before 2026-10-20 05:26:59 were set aside, after two corrections: (1) the first and last laboratory value no longer depend on the order of the extracted rows when two values share a time; (2) AKI already present at hour 24 is counted as 'before hour 24' and is not at risk, as for the other complications. All 18 models were developed again in MIMIC-IV from the corrected data, frozen (fingerprints below) and applied once to NWICU and eICU-CRD. The earlier files are kept in superseded_before_final_run and are not used."
+    "All models and saved external results made before 2026-11-08 05:26:59 were set aside, after two corrections: (1) the first and last laboratory value no longer depend on the order of the extracted rows when two values share a time; (2) AKI already present at hour 24 is counted as 'before hour 24' and is not at risk, as for the other complications. All 18 models were developed again in MIMIC-IV from the corrected data, frozen (fingerprints below) and applied once to NWICU and eICU-CRD. The earlier files are kept in superseded_before_final_run and are not used."
   ],
   "complications": [
     {
